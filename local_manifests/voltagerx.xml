@@ -15,6 +15,8 @@
   <remove-project name="packages_apps_GameSpace" />
   <remove-project name="packages_services_Telecomm" />
   <remove-project name="system_core" />
+  <remove-project name="frameworks_opt_telephony" />
+  <remove-project name="packages_modules_Bluetooth" />
 
   <project path="frameworks/base" name="frameworks_base" remote="vrx" />
   <project path="frameworks/native" name="frameworks_native" remote="vrx" />
@@ -25,6 +27,8 @@
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="vrx" />
   <project path="packages/services/Telecomm" name="packages_services_Telecomm" remote="vrx" />
   <project path="system/core" name="system_core" remote="vrx" />
+  <project path="frameworks/opt/telephony" name="frameworks_opt_telephony" remote="vrx" />
+  <project path="packages/modules/Bluetooth" name="packages_modules_Bluetooth" remote="vrx" />
 
   <!-- Resurrection Remix 17 pieces the UI needs -->
   <project path="packages/apps/Remixer" name="packages_apps_Remixer" remote="vrx" />
