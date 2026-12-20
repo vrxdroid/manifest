@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  VoltageRx for the Xiaomi Mi 10T / Mi 10T Pro (apollo, built as "apollon").
+  Use together with voltagerx.xml. hardware/xiaomi comes from VoltageOS's manifest.
+-->
+<manifest>
+  <remote name="vrx-github" fetch="https://github.com/" />
+
+  <project path="device/xiaomi/apollon" name="vrxdroid/device_xiaomi_apollon" remote="vrx-github" revision="17-rr" />
+  <project path="device/xiaomi/sm8250-common" name="vrxdroid/device_xiaomi_sm8250-common" remote="vrx-github" revision="17-rr" />
+  <project path="kernel/xiaomi/sm8250" name="LineageOS/android_kernel_xiaomi_sm8250" remote="vrx-github" revision="lineage-24.0" clone-depth="1" />
+  <project path="vendor/xiaomi/apollon" name="TheMuppets/proprietary_vendor_xiaomi_apollon" remote="vrx-github" revision="lineage-24.0" clone-depth="1" />
+  <project path="vendor/xiaomi/sm8250-common" name="TheMuppets/proprietary_vendor_xiaomi_sm8250-common" remote="vrx-github" revision="lineage-24.0" clone-depth="1" />
+</manifest>
