@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  VoltageRx: stock VoltageOS 17 with Resurrection Remix 17's UI.
+  Copy into .repo/local_manifests/ of a VoltageOS 17 checkout, then repo sync.
+-->
+<manifest>
+  <remote name="vrx" fetch="https://github.com/davidwkr/" revision="refs/heads/17-rr" />
+
+  <remove-project name="frameworks_base_new" />
+  <remove-project name="frameworks_native" />
+  <remove-project name="frameworks_libs_systemui" />
+  <remove-project name="packages_apps_Settings" />
+  <remove-project name="vendor_voltage" />
+
+  <project path="frameworks/base" name="voltagerx-frameworks_base" remote="vrx" />
+  <project path="frameworks/native" name="voltagerx-frameworks_native" remote="vrx" />
+  <project path="frameworks/libs/systemui" name="voltagerx-frameworks_libs_systemui" remote="vrx" />
+  <project path="packages/apps/Settings" name="voltagerx-packages_apps_Settings" remote="vrx" />
+  <project path="vendor/voltage" name="voltagerx-vendor_voltage" remote="vrx" />
+
+  <!-- Resurrection Remix 17 pieces the UI needs -->
+  <project path="packages/apps/Remixer" name="voltagerx-packages_apps_Remixer" remote="vrx" />
+  <project path="packages/apps/RRWallpapers" name="voltagerx-packages_apps_RRWallpapers" remote="vrx" />
+  <project path="frameworks/opt/slimrecent" name="voltagerx-frameworks_opt_slimrecent" remote="vrx" />
+</manifest>
