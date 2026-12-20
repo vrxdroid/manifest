@@ -11,12 +11,18 @@
   <remove-project name="frameworks_libs_systemui" />
   <remove-project name="packages_apps_Settings" />
   <remove-project name="vendor_voltage" />
+  <remove-project name="packages_apps_Launcher3" />
+  <remove-project name="packages_apps_GameSpace" />
+  <remove-project name="packages_services_Telecomm" />
 
   <project path="frameworks/base" name="frameworks_base" remote="vrx" />
   <project path="frameworks/native" name="frameworks_native" remote="vrx" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="vrx" />
   <project path="packages/apps/Settings" name="packages_apps_Settings" remote="vrx" />
   <project path="vendor/voltage" name="vendor_voltage" remote="vrx" />
+  <project path="packages/apps/Launcher3" name="packages_apps_Launcher3" remote="vrx" />
+  <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="vrx" />
+  <project path="packages/services/Telecomm" name="packages_services_Telecomm" remote="vrx" />
 
   <!-- Resurrection Remix 17 pieces the UI needs -->
   <project path="packages/apps/Remixer" name="packages_apps_Remixer" remote="vrx" />
